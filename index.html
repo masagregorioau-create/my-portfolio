@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theresa Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Orbitron', sans-serif;
+            color: white;
+            background: black;
+        }
+
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, black, #1a0000);
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        .name {
+            font-size: 1.2rem;
+            color: #ff4d4d;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+        }
+
+        .course {
+            font-size: 0.9rem;
+            color: #cccccc;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            border: 2px solid red;
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: red;
+            color: black;
+        }
+
+        .file {
+            color: #aaa;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ONLY PAGE -->
+    <div class="hero">
+        <h1>WELCOME TO MY PORTFOLIO <span class="file">(PPTX)</span></h1>
+
+        <!-- NAME -->
+        <div class="name">THERESA GREGORIO</div>
+
+        <!-- COURSE -->
+        <div class="course">BSIT - SOUTH4</div>
+
+        <a href="./portfolio.pptx" target="_blank" class="btn">
+            VIEW MY PORTFOLIO
+        </a>
+    </div>
+
+</body>
+</html>
